@@ -1,6 +1,6 @@
 {
   "name": "@rubyjobs-jp/bugoon-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Bugoon MCP Server - Access bug reports from AI coding tools",
   "type": "module",
   "bin": {
