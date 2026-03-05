@@ -1,0 +1,43 @@
+{
+  "name": "@bugoon/mcp-server",
+  "version": "1.0.0",
+  "description": "Bugoon MCP Server - Access bug reports from AI coding tools",
+  "type": "module",
+  "bin": {
+    "bugoon-mcp-server": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "bugoon",
+    "mcp",
+    "model-context-protocol",
+    "bug-tracking",
+    "ai-tools"
+  ],
+  "author": "RUBY JOBS K.K.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ruby-inc/bugoon-mcp-server.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.0"
+  },
+  "peerDependencies": {
+    "zod": "^3.25 || ^4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "~5.9.3",
+    "zod": "^3.25.0"
+  }
+}
