@@ -1,4 +1,4 @@
-# @bugoon/mcp-server
+# @rubyjobs-jp/bugoon-mcp-server
 
 [Bugoon](https://bugoon.com) の MCP (Model Context Protocol) サーバー。
 
@@ -21,7 +21,7 @@ Bugoon ダッシュボード > プロジェクト設定 > シークレットキ�
   "mcpServers": {
     "bugoon": {
       "command": "npx",
-      "args": ["-y", "@bugoon/mcp-server"],
+      "args": ["-y", "@rubyjobs-jp/bugoon-mcp-server"],
       "env": {
         "BUGOON_API_URL": "https://bugoon.com",
         "BUGOON_SECRET_KEY": "your-secret-key"
@@ -40,7 +40,7 @@ Bugoon ダッシュボード > プロジェクト設定 > シークレットキ�
   "mcpServers": {
     "bugoon": {
       "command": "npx",
-      "args": ["-y", "@bugoon/mcp-server"],
+      "args": ["-y", "@rubyjobs-jp/bugoon-mcp-server"],
       "env": {
         "BUGOON_API_URL": "https://bugoon.com",
         "BUGOON_SECRET_KEY": "your-secret-key"
