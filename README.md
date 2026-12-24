@@ -1,6 +1,9 @@
 # @rubyjobs-jp/bugoon-mcp-server
 
-[Bugoon](https://bugoon.com) の MCP (Model Context Protocol) サーバー。
+> **提供終了**: 接続先の Bugoon は 2026 年 12 月 24 日に提供を終了しました。このサーバーは動作しません。コードは参考用に残しています。
+> 詳しくは [お知らせ](https://rubyjobs.jp/news/p11_yq_vr) をご覧ください。
+
+Bugoon の MCP (Model Context Protocol) サーバー。
 
 AI コーディングツール（Claude Code, Cursor）から Bugoon のバグレポートを直接取得・更新できます。
 
